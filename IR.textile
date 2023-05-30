@@ -1,3 +1,11 @@
+Interpretation of IR variability of AGNs in the hollow bi-conical dust
+  outflow model  
+V. L. Oknyansky, C. M. Gaskell  
+URL: http://arxiv.org/abs/2305.17781v1  
+Published: 2023-05-28T17:38:30Z  
+  We show that, contrary to simple predictions, most AGNs show at best only a small increase of lags with increasing wavelength in the J, H, K, and L bands . We suggest that a possible cause of this near simultaneity of the variability from the near-IR to the mid-IR is that the hot dust is in a hollow bi-conical outflow of which we preferentially see the near side. In the proposed model sublimation or re-creation of dust (with some delay relative luminosity variations) along our line of sight in the hollow cone could be a factor in explaining the changing look phenomenon of AGNs. Variations in the dust obscuration can help explain changes in relationship of H-beta time delay on Luv variability. The relative wavelength independence of IR lags simplifies the use of IR lags for estimating cosmological parameters.   
+
+
 The role of grain size in AGN torus dust models
 Omaira González-Martín, Cristina Ramos Almeida, Jacopo Fritz, Almudena Alonso-Herrero, Sebastian F. Hönig, Patrick F. Roche, Donaji Esparza-Arredondo, Ismael García-Bernete, Santiago García-Burillo, Natalia Osorio-Clavijo, Ulises Reyes-Amador, Marko Stalevski, César Victoria-Ceballos
 URL: http://arxiv.org/abs/2305.11331v1
