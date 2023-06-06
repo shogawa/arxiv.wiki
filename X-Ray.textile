@@ -1,3 +1,10 @@
+Multiwavelength variability of gamma-ray emitting narrow-line Seyfert 1
+  galaxies  
+Su Yao, S. Komossa  
+URL: http://arxiv.org/abs/2305.17645v3  
+Published: 2023-05-28T06:34:45Z  
+  As one of the drivers of feedback in active galactic nuclei (AGNs), the jets launched from supermassive black holes (SMBHs) are important for understanding the co-evolution of SMBHs and their host galaxies. However, the formation of AGN jets is far from clear. The discovery of gamma-ray narrow-line Seyfert 1 (NLS1) galaxies during the past two decades has provided us with a new means of studying the link between jets and accretion processes and the formation of jets. Here, we explore the coupling of jet and accretion discs in seven bright gamma-ray NLS1 galaxies by studying simultaneous optical/ultraviolet and X-ray observations of these systems taken by Swift. The results show that, except for 1H 0323+342 in which the X-rays are significantly contributed from the accretion disc, the observed X-ray emission of the other sources is dominated by the jet, and accretion process makes little contribution if not absent. Although the origin of the X-ray emission is different, the broad-band spectral shape characterized by alpha_ox and the X-ray flux is found to follow the same evolutionary trend in 1H 0323+342, PMN J0948+0022, and PKS 1502+036. For the remaining sources, the trend is not observed or the sampling is not dense enough.   
+
 The eROSITA Final Equatorial Depth Survey (eFEDS): Complex absorption
   and soft excesses in hard X-ray--selected active galactic nuclei  
 Sophia G. H. Waddell, Kirpal Nandra, Johannes Buchner, Qiaoya Wu, Yue Shen, Riccardo Arcodia, Andrea Merloni, Mara Salvato, Thomas Dauser, Thomas Boller, Teng Liu, Johan Comparat, Julien Wolf, Tom Dwelly, Claudio Ricci, Joel R. Brownstein, Marcella Brusa  
