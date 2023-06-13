@@ -1,3 +1,10 @@
+A Decade of Near-Infrared Variability in NGC4388: Insights into the AGN
+  Structure  
+Luis G. Dahmer-Hahn, Alberto Rodríguez-Ardila, Marina Bianchin, Rogemar A. Riffel, Rogério Riffel, Thaisa Storchi-Bergmann, Lei Hao  
+URL: http://arxiv.org/abs/2306.06916v1  
+Published: 2023-06-12T07:35:44Z  
+  Variability studies have proven to be a powerful diagnostic tool for understanding the physics and properties of of Active Galactic Nuclei (AGNs). They provide insights into the spatial and temporal distribution of the emitting regions, the structure and dynamics of the accretion disk, and the properties of the central black hole. Here, we have analysed the K-band spectral variability of the Seyfert 1.9/2 galaxy NGC4388 spanning five epochs over a period of ten years. We have performed spectral synthesis of the nuclear region and found that the contribution of warm dust (T~800K) declined by 88% during these 10 years. In the same period, the [CaVIII] coronal line decreased 61%, whereas BrG emission declined 35%. For the HeI and H2, we did not detect any significant variation beyond their uncertainties. Based on the time span of these changes, we estimate that the region where the warm dust is produced is smaller than 0.6pc, which suggests that this spectral feature comes from the innermost part of the region sampled, directly from the AGN torus. On the other hand, the bulk of [CaVIII] is produced in the inner ~2pc and the nuclear BrG region is more extended, spanning a region larger than 3pc. Lastly, HeI and H2 are even more external, with most of the emission probably being produced in the host galaxy rather than in the AGN. This is the first spectroscopic variability study in the NIR for an AGN where the central source is not directly visible.   
+
 Probing the Heart of Active Narrow-line Seyfert 1 Galaxies with VERA
   Wideband Polarimetry  
 Mieko Takamura, Kazuhiro Hada, Mareki Honma, Tomoaki Oyama, Aya Yamauchi, Syunsaku Suzuki, Yoshiaki Hagiwara, Monica Orienti, Filippo D'Ammando, Jongho Park, Minchul Kam, Akihiro Doi  
